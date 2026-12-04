@@ -179,6 +179,110 @@
           "explanation": "Has no specific meaning, just being a part of a word"
         }
       ]
+    },
+    {
+      "id": "白",
+      "hsk": 1,
+      "sgs": 7,
+      "pinyin": "bái",
+      "senses": [
+        {
+          "id": 1,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "surname Bai - testing edit",
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "Bai ethnic group",
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "white",
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "in vain",
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "free of charge",
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) (of facts, the truth, a situation) clear; evident (e.g. 真相大白[zhēn xiàng dà bái])",
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) plain; without additions (e.g. 白飯|白饭[bái fàn])",
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) to explain; to state (e.g. 辯白|辩白[biàn bái])",
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) to give a disdainful look (e.g. 白了他一眼[bái le tā yī yǎn])",
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) vernacular (e.g. 白話|白话[bái huà])",
+          "explanation": ""
+        },
+        {
+          "id": 11,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) spoken lines in opera (e.g. 念白[niàn bái])",
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "hsk": 1,
+          "sgs": 7,
+          "pinyin": "bái",
+          "definition": "(bound form) reactionary; anti-communist (e.g. 白區|白区[bái qū])",
+          "explanation": ""
+        }
+      ]
     }
   ],
   "phrases": [
@@ -210,5 +314,3 @@
     }
   ]
 }
-
-
