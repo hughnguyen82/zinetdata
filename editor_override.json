@@ -1,0 +1,214 @@
+{
+  "words": [
+    {
+      "id": "的",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "de, dī, dí, dì",
+      "senses": [
+        {
+          "id": 1,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "definition": "of; (possessive particle)",
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "definition": "(used after an attribute when it modifies a noun)",
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "definition": "(used at the end of a declarative sentence for emphasis)",
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "definition": "(used after a noun, verb or adjective to form an expression to mean one that be (noun, adjective) or does (verb)",
+          "explanation": "as in 皮革的: one made of leather; 跑堂儿的: a waiter (literally, one who runs back and forth in a restaurant); 新的: new one)"
+        },
+        {
+          "id": 5,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "dì, di",
+          "definition": "(different pronunciation in poetry and songs)",
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "dī",
+          "definition": "(bound form) a taxi; a cab",
+          "explanation": "abbr. for 的士[dī shì] which sounds like taxi in English"
+        },
+        {
+          "id": 7,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "dí",
+          "definition": "really and truly",
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "dì",
+          "definition": "(bound form) bull's-eye; target",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "有的",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "yǒu de",
+      "header-subwords": [
+        {
+          "subword": "有",
+          "sense": 1
+        },
+        {
+          "subword": "的",
+          "sense": 4
+        }
+      ],
+      "senses": [
+        {
+          "id": 1,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǒu de",
+          "definition": "(there are) some (who are...)",
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǒu de",
+          "definition": "some (exist)",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "哪个",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "nǎ ge",
+      "header-subwords": [
+        {
+          "subword": "哪",
+          "sense": 1
+        },
+        {
+          "subword": "个",
+          "sense": 4
+        }
+      ],
+      "senses": [
+        {
+          "id": 1,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "nǎ ge",
+          "definition": "which",
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "nǎ ge",
+          "definition": "who",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": "个",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "gě, gè, ge",
+      "senses": [
+        {
+          "id": 1,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "gě",
+          "definition": "used in 自個兒|自个儿[zì gě r]",
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "gè",
+          "definition": "(classifier used before a noun that has no specific classifier)",
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "gè",
+          "definition": "(bound form) individual",
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ge",
+          "definition": "(suffix)",
+          "explanation": "Has no specific meaning, just being a part of a word"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "我的妈妈",
+      "senses": [
+        {
+          "id": 1,
+          "hsk": 1,
+          "sgs": 1,
+          "definition": "my mother",
+          "explanation": "",
+          "subwords": [
+            {
+              "subword": "我",
+              "sense": 1
+            },
+            {
+              "subword": "的",
+              "sense": 1
+            },
+            {
+              "subword": "妈妈",
+              "sense": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+
