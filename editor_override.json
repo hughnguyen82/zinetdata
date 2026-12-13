@@ -41,7 +41,7 @@
           "hsk": 1,
           "sgs": 1,
           "pinyin": "ài",
-          "definition": "Idea of love or strong emotional attachment or care toward a person or thing.",
+          "definition": "idea of love or strong emotional attachment or care toward a person or thing",
           "explanation": null,
           "display_order": 3
         },
@@ -50,7 +50,7 @@
           "hsk": 1,
           "sgs": 1,
           "pinyin": "ài",
-          "definition": "Idea of liking or enjoying or having a strong preference for something.",
+          "definition": "idea of liking or enjoying or having a strong preference for something",
           "explanation": null,
           "display_order": 4
         },
@@ -63,6 +63,441 @@
           "definition": "favorite; someone or something one loves or treasure",
           "explanation": null,
           "word_type": "noun"
+        }
+      ]
+    },
+    {
+      "id": "可",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "kě",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kě",
+          "definition": "indication of permission, ability or possibility",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kě",
+          "definition": "indication of being worthy of or deserving something",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kě",
+          "definition": "really; very",
+          "explanation": "intensifies a description, colloquially",
+          "word_type": "adverb",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "可爱",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "kě ài",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "kě ài",
+          "word_type": "",
+          "definition": "lovely; cute",
+          "explanation": "being worthy of or deserving love",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S2"
+            },
+            {
+              "subword": "爱",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "可惜",
+      "hsk": 4,
+      "sgs": 5,
+      "pinyin": "kě xī",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 5,
+          "pinyin": "kě xī",
+          "word_type": "",
+          "definition": "unfortunately; a pity",
+          "explanation": "deserving regrets",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S2"
+            },
+            {
+              "subword": "惜",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "可怕",
+      "hsk": 5,
+      "sgs": 2,
+      "pinyin": "kě pà",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 2,
+          "pinyin": "kě pà",
+          "word_type": "",
+          "definition": "frightening",
+          "explanation": "very alarming; causing fear",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S2"
+            },
+            {
+              "subword": "怕",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "可口",
+      "hsk": 6,
+      "sgs": 1,
+      "pinyin": "kě kǒu",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 1,
+          "pinyin": "kě kǒu",
+          "word_type": "",
+          "definition": "tasty; appetizing",
+          "explanation": "worthy of the mouth, of being eaten",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S2"
+            },
+            {
+              "subword": "口",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "可怜",
+      "hsk": 6,
+      "sgs": 4,
+      "pinyin": "kě lián",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 4,
+          "pinyin": "kě lián",
+          "word_type": "",
+          "definition": "pitiful; to pity",
+          "explanation": "deserving sympathy or pity",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S2"
+            },
+            {
+              "subword": "怜",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "怕",
+      "hsk": 3,
+      "sgs": 2,
+      "pinyin": "pà",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "pà",
+          "definition": "idea of fear or the feeling dread toward something",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "pà",
+          "definition": "idea of worry or anxiety about a possibility",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "pà",
+          "definition": "to fear; to be afraid of",
+          "explanation": "feeling afraid of someone or something",
+          "word_type": "verb",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "口",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "kǒu",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "idea of an opening or passage through which things go in or out",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "idea of the mouth as the organ of speaking, producing words.",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "idea of the mouth as the organ that tastes and eats food.",
+          "explanation": null,
+          "display_order": 5
+        },
+        {
+          "id": "S4",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "counting people as mouths, each member of a household as one mouth to feed.",
+          "explanation": null,
+          "display_order": 6
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "mouth; an opening of a container or object",
+          "explanation": null,
+          "word_type": "noun",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "measure word for people as members of a household",
+          "explanation": null,
+          "word_type": "measure",
+          "display_order": 1
+        },
+        {
+          "id": "M3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "kǒu",
+          "definition": "measure word for items that have an opening or mouth-like shape, such as wells.",
+          "explanation": null,
+          "word_type": "measure",
+          "display_order": 2
+        }
+      ]
+    },
+    {
+      "id": "可是",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "kě shì",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "kě shì",
+          "word_type": "",
+          "definition": "but; however; indeed",
+          "explanation": "possibility of truth",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S1"
+            },
+            {
+              "subword": "是",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "可靠",
+      "hsk": 5,
+      "sgs": 4,
+      "pinyin": "kě kào",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 4,
+          "pinyin": "kě kào",
+          "word_type": "",
+          "definition": "reliable; dependable",
+          "explanation": "worthy of trust; 靠 contributes the idea of being something one can depend on",
+          "sense-subwords": [
+            {
+              "subword": "可",
+              "sense": "S1"
+            },
+            {
+              "subword": "靠",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "认可",
+      "hsk": 6,
+      "sgs": 1,
+      "pinyin": "rèn kě",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 1,
+          "pinyin": "rèn kě",
+          "word_type": "",
+          "definition": "approve; recognize",
+          "explanation": "accepting and endorsing something as acceptable",
+          "sense-subwords": [
+            {
+              "subword": "认",
+              "sense": "S2"
+            },
+            {
+              "subword": "可",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "以",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "yǐ",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǐ",
+          "definition": "idea of using a mean or method to do something",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǐ",
+          "definition": "The idea of treating something as, or considering it to be, something else.",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǐ",
+          "definition": "The idea of marking a reference point or boundary, in space or time, from which a range extends.",
+          "explanation": null,
+          "display_order": 5
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǐ",
+          "definition": "by; using; by means of",
+          "explanation": "introduces the method or means by which an action is done",
+          "word_type": "preposition",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǐ",
+          "definition": "to take as; to regard as",
+          "explanation": "treats someone or something as a particular thing",
+          "word_type": "verb",
+          "display_order": 1
+        },
+        {
+          "id": "M3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "yǐ",
+          "word_type": "grammar",
+          "definition": "Locative/Temporal Boundary Marker",
+          "explanation": "[以 + Locality/Time word (上/下/内/外/前/后/来/往)] forms a phrase indicating a boundary, reference point, or range, e.g., 以上, 以后, 以来.",
+          "display_order": 2
         }
       ]
     }
