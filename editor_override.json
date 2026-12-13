@@ -3,33 +3,43 @@
   "phrases": [
     {
       "id": "他|是|我|的|同学。",
+      "senses": [],
+      "deleted": true
+    },
+    {
+      "id": "他|是|我|的|爸 爸。",
       "senses": [
         {
           "id": "M1",
           "hsk": 1,
           "sgs": 1,
-          "definition": "He is my classmate.",
+          "definition": "He is my father.",
           "explanation": "",
           "subwords": [
             {
               "subword": "他",
-              "sense": "M1"
+              "sense": "M1",
+              "show_in_sense_card": true
             },
             {
               "subword": "是",
-              "sense": "S1"
+              "sense": "S1",
+              "show_in_sense_card": true
             },
             {
               "subword": "我",
-              "sense": "M1"
+              "sense": "M1",
+              "show_in_sense_card": true
             },
             {
               "subword": "的",
-              "sense": "M1"
+              "sense": "M1",
+              "show_in_sense_card": true
             },
             {
-              "subword": "同学",
-              "sense": "M1"
+              "subword": "爸爸",
+              "sense": "M1",
+              "show_in_sense_card": true
             }
           ]
         }
