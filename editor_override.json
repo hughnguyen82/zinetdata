@@ -1,1 +1,71 @@
-
+{
+  "words": [
+    {
+      "id": "爱",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "ài",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ài",
+          "definition": "to love; to feel deep affection",
+          "explanation": null,
+          "word_type": "verb",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ài",
+          "definition": "to like; to be fond of; to cherish; to treasure",
+          "explanation": null,
+          "word_type": "verb",
+          "display_order": 1
+        },
+        {
+          "id": "M3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ài",
+          "definition": "love; affection; deep feeling",
+          "explanation": null,
+          "word_type": "noun",
+          "display_order": 2
+        },
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ài",
+          "definition": "Idea of love or strong emotional attachment or care toward a person or thing.",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ài",
+          "definition": "Idea of liking or enjoying or having a strong preference for something.",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "M4",
+          "display_order": 5,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "ài",
+          "definition": "favorite; someone or something one loves or treasure",
+          "explanation": null,
+          "word_type": "noun"
+        }
+      ]
+    }
+  ],
+  "phrases": []
+}
