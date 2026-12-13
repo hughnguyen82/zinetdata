@@ -283,6 +283,195 @@
           "explanation": ""
         }
       ]
+    },
+    {
+      "id": "毛病",
+      "hsk": 5,
+      "sgs": 2,
+      "pinyin": "máo bìng",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 5,
+          "sgs": 2,
+          "pinyin": "máo bìng",
+          "definition": "fault; defect; problem",
+          "explanation": "a small defect or minor illness; a flaw or malfunction, like an ailment",
+          "sense-subwords": [
+            {
+              "subword": "毛",
+              "sense": "S2"
+            },
+            {
+              "subword": "病",
+              "sense": "S1"
+            }
+          ],
+          "word_type": "noun"
+        }
+      ]
+    },
+    {
+      "id": "爸爸",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bà ba",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bà ba",
+          "word_type": "noun",
+          "definition": "dad; father",
+          "explanation": "a male parent; 爸 gives the sense of father",
+          "sense-subwords": [
+            {
+              "subword": "爸",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "忙",
+      "hsk": 1,
+      "sgs": 2,
+      "pinyin": "máng",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 2,
+          "pinyin": "máng",
+          "definition": "busy",
+          "explanation": "having a lot to do",
+          "word_type": "adjective",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "display_order": 1,
+          "hsk": 1,
+          "sgs": 2,
+          "pinyin": "",
+          "definition": null,
+          "explanation": null,
+          "word_type": ""
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 2,
+          "pinyin": "máng",
+          "definition": "idea of moving quickly in haste",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 2,
+          "pinyin": "máng",
+          "definition": "idea of being occupied with activity",
+          "explanation": null,
+          "display_order": 3
+        }
+      ]
+    },
+    {
+      "id": "想",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "xiǎng",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xiǎng",
+          "definition": "to think, to want to",
+          "explanation": "to form an idea or to wish to do something",
+          "word_type": "verb",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xiǎng",
+          "definition": "to miss, to long for",
+          "explanation": "to feel the absence of someone or yearn for them",
+          "word_type": "verb",
+          "display_order": 1
+        },
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xiǎng",
+          "definition": "idea of mental activity forming images or ideas",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xiǎng",
+          "definition": "idea of a mind turned toward wanting or yearning",
+          "explanation": null,
+          "display_order": 3
+        }
+      ]
+    },
+    {
+      "id": "边",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "biān",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "definition": "the idea of a side, edge, or position relative to a place or thing",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "definition": "side; edge",
+          "explanation": "the outer boundary or side of an object or area",
+          "word_type": "noun",
+          "display_order": 2
+        },
+        {
+          "id": "F1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "word_type": "grammar",
+          "definition": "Localizer Suffix",
+          "explanation": "[Noun + 边 / 面] forms a locality word meaning 'the side of', e.g. 右边, 外边, 旁边; it marks a spatial position relative to a reference noun.",
+          "display_order": 0
+        },
+        {
+          "id": "F2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "word_type": "grammar",
+          "definition": "Correlative Parallel Action Marker",
+          "explanation": "[一边 + Verb A + 一边 + Verb B] indicates two actions done simultaneously; the 边 here is part of the fixed correlative pattern, with 一边 linking the two verbal clauses.",
+          "display_order": 1
+        }
+      ]
     }
   ],
   "phrases": [
@@ -307,6 +496,40 @@
             {
               "subword": "妈妈",
               "sense": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "他|是|我|的|同学。",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "definition": "He is my classmate.",
+          "explanation": "",
+          "subwords": [
+            {
+              "subword": "他",
+              "sense": "M1"
+            },
+            {
+              "subword": "是",
+              "sense": "S1"
+            },
+            {
+              "subword": "我",
+              "sense": "M1"
+            },
+            {
+              "subword": "的",
+              "sense": 1
+            },
+            {
+              "subword": "同学",
+              "sense": "M1"
             }
           ]
         }
