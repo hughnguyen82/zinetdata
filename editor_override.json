@@ -456,7 +456,7 @@
           "hsk": 1,
           "sgs": 1,
           "pinyin": "yǐ",
-          "definition": "The idea of treating something as, or considering it to be, something else.",
+          "definition": "idea of treating something as, or considering it to be, something else.",
           "explanation": null,
           "display_order": 4
         },
@@ -465,7 +465,7 @@
           "hsk": 1,
           "sgs": 1,
           "pinyin": "yǐ",
-          "definition": "The idea of marking a reference point or boundary, in space or time, from which a range extends.",
+          "definition": "idea of marking a reference point or boundary, in space or time, from which a range extends.",
           "explanation": null,
           "display_order": 5
         },
@@ -488,16 +488,6 @@
           "explanation": "treats someone or something as a particular thing",
           "word_type": "verb",
           "display_order": 1
-        },
-        {
-          "id": "M3",
-          "hsk": 1,
-          "sgs": 1,
-          "pinyin": "yǐ",
-          "word_type": "grammar",
-          "definition": "Locative/Temporal Boundary Marker",
-          "explanation": "[以 + Locality/Time word (上/下/内/外/前/后/来/往)] forms a phrase indicating a boundary, reference point, or range, e.g., 以上, 以后, 以来.",
-          "display_order": 2
         }
       ]
     }
