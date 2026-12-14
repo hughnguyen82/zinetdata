@@ -172,7 +172,7 @@
           "pinyin": "kě pà",
           "word_type": "",
           "definition": "frightening",
-          "explanation": "very alarming; causing fear",
+          "explanation": "deserving being feared",
           "sense-subwords": [
             {
               "subword": "可",
@@ -488,6 +488,386 @@
           "explanation": "treats someone or something as a particular thing",
           "word_type": "verb",
           "display_order": 1
+        }
+      ]
+    },
+    {
+      "id": "不",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bù, bu",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bù",
+          "definition": "Idea of denying or negating a state, quality, or action.",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bù",
+          "definition": "not; no",
+          "explanation": "Negates a verb, adjective, or action; the standard way to say something is not the case.",
+          "word_type": "adverb",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bu",
+          "word_type": "grammar",
+          "definition": "Potential Complement Negation Infix",
+          "explanation": "[Verb + 不 + Complement] (e.g., 看不起, 吃不下) expresses inability or impossibility of achieving the result. 不 sits inside the verb-complement structure and is neutral tone.",
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "id": "爸",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bà",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bà",
+          "definition": "dad; father; papa; usually used as a repeated word 爸爸",
+          "explanation": null,
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "爸爸",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bà ba",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bà ba",
+          "word_type": "",
+          "definition": "dad; father; papa",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "爸",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "情",
+      "hsk": 2,
+      "sgs": 2,
+      "pinyin": "qíng",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 2,
+          "sgs": 2,
+          "pinyin": "qíng",
+          "definition": "idea of inner emotional states, such as warmth, love, or sorrow",
+          "explanation": null,
+          "display_order": 0
+        },
+        {
+          "id": "S2",
+          "hsk": 2,
+          "sgs": 2,
+          "pinyin": "qíng",
+          "definition": "idea of the state of affairs or the circumstances surrounding something.",
+          "explanation": null,
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "id": "爱情",
+      "hsk": 4,
+      "sgs": 2,
+      "pinyin": "ài qíng",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 2,
+          "pinyin": "ài qíng",
+          "word_type": "",
+          "definition": "romantic love",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "爱",
+              "sense": "S1"
+            },
+            {
+              "subword": "情",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "心",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "xīn",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "xīn",
+          "definition": "idea of heart; mind; the inner seat of emotion, thought, and attention",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "xīn",
+          "definition": "the heart as the innermost, central part of something",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "xīn",
+          "definition": "heart; mind; ",
+          "explanation": "could refer to the physical organs, or metaphorically the seat of emotion, thought, and attention",
+          "word_type": "noun",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "爱心",
+      "hsk": 4,
+      "sgs": 1,
+      "pinyin": "ài xīn",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 1,
+          "pinyin": "ài xīn",
+          "word_type": "",
+          "definition": "compassion; loving heart",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "爱",
+              "sense": "S1"
+            },
+            {
+              "subword": "心",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "白",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bái",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bái",
+          "definition": "idea of the white color, which connotes brightness, clarity, and openness",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bái",
+          "definition": "idea of colorlessness, blankness or emptiness",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bái",
+          "definition": "white (color)",
+          "explanation": null,
+          "word_type": "adjective",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bái",
+          "definition": "in vain; for nothing",
+          "explanation": null,
+          "word_type": "adverb",
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "id": "白色",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "bái sè",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "bái sè",
+          "word_type": "noun",
+          "definition": "white (color)",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "白",
+              "sense": "S1"
+            },
+            {
+              "subword": "色",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "绿色",
+      "hsk": 2,
+      "sgs": 2,
+      "pinyin": "lǜ sè",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 2,
+          "pinyin": "lǜ sè",
+          "word_type": "",
+          "definition": "green (color)",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "绿",
+              "sense": "S1"
+            },
+            {
+              "subword": "色",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "颜",
+      "hsk": 2,
+      "sgs": 3,
+      "pinyin": "yán",
+      "senses": [
+        {
+          "id": "S1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 3,
+          "pinyin": "yán",
+          "definition": "idea of color or pigment",
+          "explanation": null
+        },
+        {
+          "id": "S2",
+          "display_order": 1,
+          "hsk": 7,
+          "sgs": 11,
+          "pinyin": "",
+          "definition": "idea of face or facial expression",
+          "explanation": null
+        }
+      ]
+    },
+    {
+      "id": "颜色",
+      "hsk": 2,
+      "sgs": 3,
+      "pinyin": "yán sè",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 3,
+          "pinyin": "yán sè",
+          "word_type": "",
+          "definition": "colour",
+          "explanation": "the colour of something",
+          "sense-subwords": [
+            {
+              "subword": "颜",
+              "sense": "S1"
+            },
+            {
+              "subword": "色",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "白酒",
+      "hsk": 4,
+      "sgs": 5,
+      "pinyin": "bái jiǔ",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 5,
+          "pinyin": "bái jiǔ",
+          "word_type": "",
+          "definition": "clear, colorless distilled liquor",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "白",
+              "sense": "S2"
+            },
+            {
+              "subword": "酒",
+              "sense": "S1"
+            }
+          ]
         }
       ]
     }
