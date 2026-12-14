@@ -870,6 +870,467 @@
           ]
         }
       ]
+    },
+    {
+      "id": "酒",
+      "hsk": 2,
+      "sgs": 5,
+      "pinyin": "jiǔ",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 2,
+          "sgs": 5,
+          "pinyin": "jiǔ",
+          "definition": "idea of alcohol or an alcoholic beverage and its substance",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 2,
+          "sgs": 5,
+          "pinyin": "jiǔ",
+          "definition": "idea of a commercial place associated with drinks and hospitality",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 2,
+          "sgs": 5,
+          "pinyin": "jiǔ",
+          "definition": "alcohol; alcoholic drink; liquor",
+          "explanation": null,
+          "word_type": "noun",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "酒水",
+      "hsk": 6,
+      "sgs": 5,
+      "pinyin": "jiǔ shuǐ",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 5,
+          "pinyin": "jiǔ shuǐ",
+          "word_type": "",
+          "definition": "beverages",
+          "explanation": "drinks in general, including alcohol and soft drinks",
+          "sense-subwords": [
+            {
+              "subword": "酒",
+              "sense": "S1"
+            },
+            {
+              "subword": "水",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "酒吧",
+      "hsk": 5,
+      "sgs": 5,
+      "pinyin": "jiǔ bā",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 5,
+          "pinyin": "jiǔ bā",
+          "word_type": "",
+          "definition": "bar (drinking establishment)",
+          "explanation": "吧 is used for sound, as a loan word for \"bar\" in English",
+          "sense-subwords": [
+            {
+              "subword": "酒",
+              "sense": "S2"
+            },
+            {
+              "subword": "吧",
+              "sense": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "酒店",
+      "hsk": 2,
+      "sgs": 5,
+      "pinyin": "jiǔ diàn",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 5,
+          "pinyin": "jiǔ diàn",
+          "word_type": "",
+          "definition": "hotel",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "酒",
+              "sense": "S2"
+            },
+            {
+              "subword": "店",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "店",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "diàn",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "diàn",
+          "definition": "idea of a place where goods or services are sold or lodging is provided",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "M1",
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "diàn",
+          "definition": "shop; store",
+          "explanation": "a place where goods or services are sold",
+          "word_type": "noun",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "半",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bàn",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bàn",
+          "definition": "idea of one half, or a portion of a whole, or dividing into two halves",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bàn",
+          "definition": "half",
+          "explanation": null,
+          "word_type": "numeral",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "半天",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "bàn tiān",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "bàn tiān",
+          "word_type": "noun",
+          "definition": "a long time",
+          "explanation": "literally half a day, but denotes a period of time felt to be very long; quite a while",
+          "sense-subwords": [
+            {
+              "subword": "半",
+              "sense": "S1"
+            },
+            {
+              "subword": "天",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "包",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bāo",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bāo",
+          "definition": "idea of a container that encloses items; idea of surrounding or enfolding something inside",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bāo",
+          "definition": "to wrap",
+          "explanation": "to cover something by enfolding it",
+          "word_type": "verb",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bāo",
+          "definition": "bag",
+          "explanation": "a container for carrying things",
+          "word_type": "noun",
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "id": "红包",
+      "hsk": 4,
+      "sgs": 1,
+      "pinyin": "hóng bāo",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 1,
+          "pinyin": "hóng bāo",
+          "word_type": "",
+          "definition": "red envelope; lucky money",
+          "explanation": "红 contributes the festive red color and luck sense; a small packet holding money",
+          "sense-subwords": [
+            {
+              "subword": "红",
+              "sense": "S1"
+            },
+            {
+              "subword": "包",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "书包",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "shū bāo",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "shū bāo",
+          "word_type": "",
+          "definition": "school bag",
+          "explanation": "bag for carrying books; a bag for holding books",
+          "sense-subwords": [
+            {
+              "subword": "书",
+              "sense": "S1"
+            },
+            {
+              "subword": "包",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "背包",
+      "hsk": 4,
+      "sgs": 3,
+      "pinyin": "bēi bāo",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 3,
+          "pinyin": "bēi bāo",
+          "word_type": "",
+          "definition": "backpack; to carry on the back",
+          "explanation": "背 contributes the sense of bearing something on the back; a bag carried on the back",
+          "sense-subwords": [
+            {
+              "subword": "背",
+              "sense": "S2"
+            },
+            {
+              "subword": "包",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "面包",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "miàn bāo",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "miàn bāo",
+          "word_type": "",
+          "definition": "bread",
+          "explanation": "baked food made from flour; baked dough loaves or rolls",
+          "sense-subwords": [
+            {
+              "subword": "面",
+              "sense": "S4"
+            },
+            {
+              "subword": "包",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "包子",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "bāo zi",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "bāo zi",
+          "word_type": "",
+          "definition": "steamed stuffed bun",
+          "explanation": "dough wrapped around filling; Food name.",
+          "sense-subwords": [
+            {
+              "subword": "包",
+              "sense": "S1"
+            },
+            {
+              "subword": "子",
+              "sense": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "本",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "běn",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "běn",
+          "definition": "idea of an origin or foundation from which other things grow or derive.",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "běn",
+          "definition": "idea of a book",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "běn",
+          "definition": "idea of a basic sum of money from which profit or cost is reckoned.",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S4",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "běn",
+          "definition": "idea of one's own self or one's own place, as the basic self or home.",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "běn",
+          "definition": "measure word for books",
+          "explanation": null,
+          "word_type": "measure",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "本人",
+      "hsk": 5,
+      "sgs": 1,
+      "pinyin": "běn rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 1,
+          "pinyin": "běn rén",
+          "word_type": "",
+          "definition": "oneself",
+          "explanation": "the person in question or the person mentioned previously; the person concerned",
+          "sense-subwords": [
+            {
+              "subword": "本",
+              "sense": "S4"
+            },
+            {
+              "subword": "人",
+              "sense": "S5"
+            }
+          ]
+        }
+      ]
     }
   ],
   "phrases": [
