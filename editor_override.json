@@ -1528,6 +1528,451 @@
         }
       ],
       "hanviet": "đan, đơn"
+    },
+    {
+      "id": "出",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "chū",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chū",
+          "definition": "idea of moving from inside a place to outside, or departing from a location",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chū",
+          "definition": "idea of something coming or being brought into view, into being, or into prominence",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chū",
+          "definition": "idea of something like as goods, money, or effort, flowing or passing outward",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chū",
+          "definition": "come out; emerge; rise",
+          "explanation": "to come out into view or to appear, such as the sun rising",
+          "word_type": "verb",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chū",
+          "word_type": "grammar",
+          "definition": "[direction/result]",
+          "explanation": "used after a verb to indicate outward movement or that an action has reached a successful result",
+          "display_order": 1
+        }
+      ]
+    },
+    {
+      "id": "发出",
+      "hsk": 4,
+      "sgs": 1,
+      "pinyin": "fā chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 1,
+          "pinyin": "fā chū",
+          "word_type": "",
+          "definition": "send out; emit",
+          "explanation": "发 contributes the sense of issuing something outward.; 出 contributes the sense of issuing something outward.",
+          "sense-subwords": [
+            {
+              "subword": "发",
+              "sense": "S2"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "提出",
+      "hsk": 4,
+      "sgs": 2,
+      "pinyin": "tí chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 2,
+          "pinyin": "tí chū",
+          "word_type": "",
+          "definition": "put forward; propose",
+          "explanation": "present an idea or question; 出 contributes the sense of bringing a proposal forward.",
+          "sense-subwords": [
+            {
+              "subword": "提",
+              "sense": "S2"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "推出",
+      "hsk": 4,
+      "sgs": 3,
+      "pinyin": "tuī chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 3,
+          "pinyin": "tuī chū",
+          "word_type": "",
+          "definition": "to launch; bring out",
+          "explanation": "to push a product into view; 出 contributes the sense of presenting something new to the public.",
+          "sense-subwords": [
+            {
+              "subword": "推",
+              "sense": "S1"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "演出",
+      "hsk": 4,
+      "sgs": 2,
+      "pinyin": "yǎn chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 2,
+          "pinyin": "yǎn chū",
+          "word_type": "",
+          "definition": "performance; show",
+          "explanation": "a staged presentation; 出 contributes the sense of presenting to an audience.",
+          "sense-subwords": [
+            {
+              "subword": "演",
+              "sense": "S1"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "指出",
+      "hsk": 4,
+      "sgs": 2,
+      "pinyin": "zhǐ chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 2,
+          "pinyin": "zhǐ chū",
+          "word_type": "",
+          "definition": "point out",
+          "explanation": "indicate a fact or error; 指 gives the pointing idea; 出 contributes the sense of bringing a fact into view.",
+          "sense-subwords": [
+            {
+              "subword": "指",
+              "sense": "S2"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "出版",
+      "hsk": 5,
+      "sgs": 6,
+      "pinyin": "chū bǎn",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 6,
+          "pinyin": "chū bǎn",
+          "word_type": "",
+          "definition": "to publish",
+          "explanation": "出 contributes the sense of making a work public.; 版 supplies the printed-edition sense",
+          "sense-subwords": [
+            {
+              "subword": "出",
+              "sense": "S2"
+            },
+            {
+              "subword": "版",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "展出",
+      "hsk": 5,
+      "sgs": 3,
+      "pinyin": "zhǎn chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 3,
+          "pinyin": "zhǎn chū",
+          "word_type": "",
+          "definition": "exhibit; display",
+          "explanation": "the display sense gives showing items to the public; 出 contributes the sense of showing outward to viewers.",
+          "sense-subwords": [
+            {
+              "subword": "展",
+              "sense": "S2"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "作出",
+      "hsk": 5,
+      "sgs": 1,
+      "pinyin": "zuò chū",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 1,
+          "pinyin": "zuò chū",
+          "word_type": "",
+          "definition": "make (a decision, a judgment)",
+          "explanation": "作 contributes the sense of producing a result; 出 contributes the sense of producing a result that is put forward.",
+          "sense-subwords": [
+            {
+              "subword": "作",
+              "sense": "S1"
+            },
+            {
+              "subword": "出",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "出示",
+      "hsk": 6,
+      "sgs": 4,
+      "pinyin": "chū shì",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 4,
+          "pinyin": "chū shì",
+          "word_type": "",
+          "definition": "show; present (a document)",
+          "explanation": "出 contributes the sense of bringing something forward to show.; 示 contributes the idea of presenting something to be seen.",
+          "sense-subwords": [
+            {
+              "subword": "出",
+              "sense": "S2"
+            },
+            {
+              "subword": "示",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "吃",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "chī",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chī",
+          "definition": "idea of food or eating",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chī",
+          "definition": "idea of receiving or taking in an experience or effect",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "chī",
+          "definition": "to eat",
+          "explanation": null,
+          "word_type": "verb",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "上",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "shàng",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "the idea of moving or being located higher, or ranking above",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "the idea of being on the upper surface of something",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "the idea of going onto a place or into an activity",
+          "explanation": null,
+          "display_order": 5
+        },
+        {
+          "id": "S4",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "the idea of a part or period of a day or month",
+          "explanation": null,
+          "display_order": 6
+        },
+        {
+          "id": "S5",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "the idea of attaching, catching up, or occurring right on time",
+          "explanation": null,
+          "display_order": 7
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "top; above; surface",
+          "explanation": "the upper part or surface of something",
+          "word_type": "noun",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "definition": "to go up; to climb",
+          "explanation": "to move to a higher place",
+          "word_type": "verb",
+          "display_order": 1
+        },
+        {
+          "id": "M3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng",
+          "word_type": "grammar",
+          "definition": "Directional / Resultative Complement",
+          "explanation": "[Verb + 上 (+ 来/去)] (e.g., 穿上, 关上, 爬上去) indicates attainment of a result, contact with a surface, or closure, placed after the main verb.",
+          "display_order": 2
+        }
+      ],
+      "hanviet": "thượng"
+    },
+    {
+      "id": "每",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "měi",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "měi",
+          "definition": "every; each",
+          "explanation": "indicating all members of a group individually",
+          "word_type": "determiner",
+          "display_order": 0
+        }
+      ]
     }
   ],
   "phrases": [
