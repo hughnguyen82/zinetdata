@@ -1331,6 +1331,203 @@
           ]
         }
       ]
+    },
+    {
+      "id": "的",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "dì, de",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "dì",
+          "definition": "image of a target or hitting a target, which gives the sense of aim and of being precisely correct",
+          "explanation": null,
+          "display_order": 5
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "definition": " [shows belonging]",
+          "explanation": "links a possessor to the item possessed",
+          "word_type": "grammar",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "word_type": "grammar",
+          "definition": "[links description]",
+          "explanation": "links a descriptive word or phrase to the noun it modifies",
+          "display_order": 1
+        },
+        {
+          "id": "M3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "word_type": "grammar",
+          "definition": "[one]",
+          "explanation": "put after a describing word or verb when the noun is left out, to mean a person or thing.",
+          "display_order": 2
+        },
+        {
+          "id": "M4",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "word_type": "grammar",
+          "definition": "[stresses details]",
+          "explanation": "used with 是 [shì] to stress when, where, how, or by whom something already happened",
+          "display_order": 3
+        },
+        {
+          "id": "M5",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "de",
+          "word_type": "grammar",
+          "definition": "[shows certainty]",
+          "explanation": "put at the end of a sentence to show that the speaker is sure something is true or will happen.",
+          "display_order": 4
+        }
+      ]
+    },
+    {
+      "id": "边",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "biān",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "definition": "the idea of a side, edge, outer boundary, or proximate position relative to a place or thing",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "definition": "side; edge",
+          "explanation": "the outer boundary or side of an object or area",
+          "word_type": "noun",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "word_type": "grammar",
+          "definition": "[location or direction suffix]",
+          "explanation": "used after words for location or direction to give meaning 'the side of' or 'the direction of'",
+          "display_order": 1
+        },
+        {
+          "id": "M3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "biān",
+          "word_type": "grammar",
+          "definition": "[actions done simultaneously]",
+          "explanation": "[边 + Verb A + 边 + Verb B] indicates two actions done simultaneously, \"side-by-side\" in a sense.",
+          "display_order": 2
+        }
+      ]
+    },
+    {
+      "id": "菜",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "cài",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "cài",
+          "definition": "idea of vegetables as food, or just a dish of food in general",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "cài",
+          "definition": "vegetable; food dish",
+          "explanation": null,
+          "word_type": "noun",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "单",
+      "hsk": 3,
+      "sgs": 3,
+      "pinyin": "dān",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 3,
+          "sgs": 3,
+          "pinyin": "dān",
+          "definition": "odd; single (not paired)",
+          "explanation": "not divisible evenly by two, or not in a pair",
+          "word_type": "adjective",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 3,
+          "sgs": 3,
+          "pinyin": "dān",
+          "definition": "bill; list; form (sheet of paper)",
+          "explanation": "a written sheet recording or listing items",
+          "word_type": "noun",
+          "display_order": 1
+        },
+        {
+          "id": "S1",
+          "hsk": 3,
+          "sgs": 3,
+          "pinyin": "dān",
+          "definition": "idea of one alone, not multiple, paired, or complex",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S2",
+          "hsk": 3,
+          "sgs": 3,
+          "pinyin": "dān",
+          "definition": "idea of a flat sheet, usually for recording or listing items",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "S3",
+          "hsk": 3,
+          "sgs": 3,
+          "pinyin": "dān",
+          "definition": "idea of a separate individual unit within a system",
+          "explanation": null,
+          "display_order": 5
+        }
+      ],
+      "hanviet": "đan, đơn"
     }
   ],
   "phrases": [
