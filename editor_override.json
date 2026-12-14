@@ -492,5 +492,41 @@
       ]
     }
   ],
-  "phrases": []
+  "phrases": [
+    {
+      "id": "他是我的同学",
+      "hsk": 1,
+      "sgs": 1,
+      "edit_text": "他|是|我|的|同学。",
+      "definition": "He is my classmate.",
+      "explanation": "",
+      "subwords": [
+        {
+          "subword": "他",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "是",
+          "sense": "S1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "我",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "的",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "同学",
+          "sense": "M1",
+          "show_in_sense_card": true
+        }
+      ]
+    }
+  ]
 }
