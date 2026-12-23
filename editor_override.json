@@ -364,19 +364,29 @@
           "hsk": 3,
           "sgs": 1,
           "pinyin": "kě shì",
-          "word_type": "",
-          "definition": "but; however; indeed",
-          "explanation": "possibility of truth",
-          "sense-subwords": [
-            {
-              "subword": "可",
-              "sense": "S1"
-            },
-            {
-              "subword": "是",
-              "sense": "S2"
-            }
-          ]
+          "word_type": "conjunction",
+          "definition": "but",
+          "explanation": null
+        },
+        {
+          "id": "M2",
+          "display_order": 1,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "kě shì",
+          "definition": "to be indeed",
+          "explanation": null,
+          "word_type": "verb"
+        }
+      ],
+      "header-subwords": [
+        {
+          "subword": "可",
+          "sense": "S1"
+        },
+        {
+          "subword": "是",
+          "sense": "S2"
         }
       ]
     },
@@ -1973,6 +1983,285 @@
           "display_order": 0
         }
       ]
+    },
+    {
+      "id": "常",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "cháng",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "cháng",
+          "definition": "idea of recurring regularly or lasting over time",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "cháng",
+          "definition": "idea of the typical, standard state of things",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "cháng",
+          "definition": "often",
+          "explanation": null,
+          "word_type": "adverb",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "非常",
+      "hsk": 1,
+      "sgs": 2,
+      "pinyin": "fēi cháng",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 1,
+          "sgs": 2,
+          "pinyin": "fēi cháng",
+          "word_type": "",
+          "definition": "extremely; very",
+          "explanation": "非 contributes the idea of going beyond the ordinary; beyond the usual degree",
+          "sense-subwords": [
+            {
+              "subword": "非",
+              "sense": "S1"
+            },
+            {
+              "subword": "常",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "异常",
+      "hsk": 6,
+      "sgs": 5,
+      "pinyin": "yì cháng",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 5,
+          "pinyin": "yì cháng",
+          "word_type": "",
+          "definition": "unusual, abnormal",
+          "explanation": "异 gives the sense of deviating from normal; departing from the normal state",
+          "sense-subwords": [
+            {
+              "subword": "异",
+              "sense": "S1"
+            },
+            {
+              "subword": "常",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "是",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "shì",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "definition": "idea of being or equivalence",
+          "explanation": null,
+          "display_order": 5
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "definition": "idea of confirmation or assertion of truth",
+          "explanation": null,
+          "display_order": 6
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "definition": "demonstrative sense referring back to a previous situation",
+          "explanation": null,
+          "display_order": 7
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "definition": "to be",
+          "explanation": "links a subject with a noun or description",
+          "word_type": "verb",
+          "display_order": 0
+        },
+        {
+          "id": "M2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "definition": "to be right or correct",
+          "explanation": "used to agree that someone is correct",
+          "word_type": "verb",
+          "display_order": 1
+        },
+        {
+          "id": "M4",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "word_type": "grammar",
+          "definition": "[stressed details]",
+          "explanation": "used with 的 de to stress when, where, how, or by whom something happened",
+          "display_order": 3
+        },
+        {
+          "id": "M5",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shì",
+          "word_type": "grammar",
+          "definition": "[before an option]",
+          "explanation": "placed before one of the options in an either-or question, or after words meaning 'or', 'even', 'such as', 'not only', 'whether' or 'call', adding little meaning of its own",
+          "display_order": 4
+        }
+      ]
+    },
+    {
+      "id": "是否",
+      "hsk": 4,
+      "sgs": 5,
+      "pinyin": "shì fǒu",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 5,
+          "pinyin": "shì fǒu",
+          "word_type": "",
+          "definition": "whether or not",
+          "explanation": "asks whether something is so or not; posing a yes-or-no alternative; more formal equivalent to 是不是",
+          "sense-subwords": [
+            {
+              "subword": "是",
+              "sense": "S1"
+            },
+            {
+              "subword": "否",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "但是",
+      "hsk": 2,
+      "sgs": 2,
+      "pinyin": "dàn shì",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 2,
+          "pinyin": "dàn shì",
+          "word_type": "",
+          "definition": "but; however",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "但",
+              "sense": "S1"
+            },
+            {
+              "subword": "是",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "还是",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "hái shi",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "hái shi",
+          "word_type": "",
+          "definition": "still; or",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "还",
+              "sense": "S2"
+            },
+            {
+              "subword": "是",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "爱好",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "ài hào",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "ài hào",
+          "word_type": "",
+          "definition": "hobby; interest",
+          "explanation": "爱 gives the sense of enjoying an activity.; 好 contributes the sense of fondness",
+          "sense-subwords": [
+            {
+              "subword": "爱",
+              "sense": "S2"
+            },
+            {
+              "subword": "好",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
     }
   ],
   "phrases": [
@@ -1991,7 +2280,7 @@
         },
         {
           "subword": "是",
-          "sense": "S1",
+          "sense": "M1",
           "show_in_sense_card": true
         },
         {
