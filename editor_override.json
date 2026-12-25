@@ -2300,84 +2300,10 @@
   ],
   "phrases": [
     {
-      "id": "他是我的同学",
-      "hsk": 1,
-      "sgs": 1,
-      "edit_text": "他|是|我|的|同学。",
-      "definition": "He is my classmate.",
-      "explanation": "",
-      "subwords": [
-        {
-          "subword": "他",
-          "sense": "M1",
-          "show_in_sense_card": true
-        },
-        {
-          "subword": "是",
-          "sense": "M1",
-          "show_in_sense_card": true
-        },
-        {
-          "subword": "我",
-          "sense": "M1",
-          "show_in_sense_card": true
-        },
-        {
-          "subword": "的",
-          "sense": "M1",
-          "show_in_sense_card": true
-        },
-        {
-          "subword": "同学",
-          "sense": "M1",
-          "show_in_sense_card": true
-        }
-      ]
-    },
-    {
-      "id": "我知道我的父母爱我",
-      "hsk": 4,
-      "sgs": 2,
-      "edit_text": "我|知道|我|的|父母|爱|我。",
-      "definition": "I know that my parents love me.",
-      "explanation": "",
-      "subwords": [
-        {
-          "subword": "我",
-          "sense": "M1"
-        },
-        {
-          "subword": "知道",
-          "sense": "M1"
-        },
-        {
-          "subword": "我",
-          "sense": "M1"
-        },
-        {
-          "subword": "的",
-          "sense": "M1"
-        },
-        {
-          "subword": "父母",
-          "sense": "M1"
-        },
-        {
-          "subword": "爱",
-          "sense": "M1",
-          "show_in_sense_card": true
-        },
-        {
-          "subword": "我",
-          "sense": "M1"
-        }
-      ]
-    },
-    {
       "id": "永远不会有太多的爱",
       "hsk": 4,
       "sgs": 5,
-      "edit_text": "永远|不|会|有|太|多|的|爱。",
+      "edit_text": "永远 不 会 有 太 多 的 爱。",
       "definition": "There can never be too much love.",
       "explanation": "",
       "subwords": [
@@ -2413,6 +2339,80 @@
         {
           "subword": "爱",
           "sense": "M3",
+          "show_in_sense_card": true
+        }
+      ]
+    },
+    {
+      "id": "我知道我的父母爱我",
+      "hsk": 4,
+      "sgs": 2,
+      "edit_text": "我 知道 我 的 父母 爱 我。",
+      "definition": "I know that my parents love me.",
+      "explanation": "",
+      "subwords": [
+        {
+          "subword": "我",
+          "sense": "M1"
+        },
+        {
+          "subword": "知道",
+          "sense": "M1"
+        },
+        {
+          "subword": "我",
+          "sense": "M1"
+        },
+        {
+          "subword": "的",
+          "sense": "M1"
+        },
+        {
+          "subword": "父母",
+          "sense": "M1"
+        },
+        {
+          "subword": "爱",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "我",
+          "sense": "M1"
+        }
+      ]
+    },
+    {
+      "id": "他是我的同学",
+      "hsk": 1,
+      "sgs": 1,
+      "edit_text": "他 是 我 的 同学。",
+      "definition": "He is my classmate.",
+      "explanation": "",
+      "subwords": [
+        {
+          "subword": "他",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "是",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "我",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "的",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "同学",
+          "sense": "M1",
           "show_in_sense_card": true
         }
       ]
