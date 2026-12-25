@@ -2296,6 +2296,324 @@
           "display_order": 0
         }
       ]
+    },
+    {
+      "id": "学",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "xué",
+      "senses": [
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xué",
+          "definition": "to study; to learn",
+          "explanation": null,
+          "word_type": "verb",
+          "refSenseId": "S1",
+          "display_order": 0
+        },
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xué",
+          "definition": "idea of learning or studying",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xué",
+          "definition": "idea of a school, an academic or education system",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xué",
+          "definition": "idea of an organized body of knowledge or branch of study",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "S4",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "xué",
+          "definition": "idea of a learner",
+          "explanation": null,
+          "display_order": 4
+        },
+        {
+          "id": "M2",
+          "display_order": 5,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "",
+          "definition": "to imitate; to mimic or copy the behavior or sound of something",
+          "explanation": null,
+          "word_type": "",
+          "refSenseId": "S1"
+        }
+      ]
+    },
+    {
+      "id": "上学",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "shàng xué",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "shàng xué",
+          "word_type": "",
+          "definition": "to go to school",
+          "explanation": "going into school; the act of attending school for study",
+          "sense-subwords": [
+            {
+              "subword": "上",
+              "sense": "S3"
+            },
+            {
+              "subword": "学",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "开学",
+      "hsk": 2,
+      "sgs": 1,
+      "pinyin": "kāi xué",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 2,
+          "sgs": 1,
+          "pinyin": "kāi xué",
+          "word_type": "",
+          "definition": "school starts",
+          "explanation": "start of the study term",
+          "sense-subwords": [
+            {
+              "subword": "开",
+              "sense": "S2"
+            },
+            {
+              "subword": "学",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "放学",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "fàng xué",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "fàng xué",
+          "word_type": "",
+          "definition": "to be dismissed from school",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "放",
+              "sense": "S1"
+            },
+            {
+              "subword": "学",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "学期",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "xué qī",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "xué qī",
+          "word_type": "",
+          "definition": "school term; semester",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "学",
+              "sense": "S2"
+            },
+            {
+              "subword": "期",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "入学",
+      "hsk": 4,
+      "sgs": 2,
+      "pinyin": "rù xué",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 2,
+          "pinyin": "rù xué",
+          "word_type": "",
+          "definition": "to enter school; to enroll",
+          "explanation": "entering an educational institution; entering to begin studying",
+          "sense-subwords": [
+            {
+              "subword": "入",
+              "sense": "S1"
+            },
+            {
+              "subword": "学",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "学年",
+      "hsk": 5,
+      "sgs": 2,
+      "pinyin": "xué nián",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 2,
+          "pinyin": "xué nián",
+          "word_type": "",
+          "definition": "school year",
+          "explanation": "a year-long study period; 年 contributes the sense of a yearly span",
+          "sense-subwords": [
+            {
+              "subword": "学",
+              "sense": "S2"
+            },
+            {
+              "subword": "年",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "升学",
+      "hsk": 6,
+      "sgs": 3,
+      "pinyin": "shēng xué",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 3,
+          "pinyin": "shēng xué",
+          "word_type": "",
+          "definition": "to advance to a higher school",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "升",
+              "sense": "S1"
+            },
+            {
+              "subword": "学",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "学问",
+      "hsk": 6,
+      "sgs": 1,
+      "pinyin": "xué wen",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 6,
+          "pinyin": "xué wen",
+          "word_type": "",
+          "definition": "knowledge gained through study",
+          "explanation": "accumulated knowledge gained through study and inquiry",
+          "sense-subwords": [
+            {
+              "subword": "学",
+              "sense": "S1"
+            },
+            {
+              "subword": "问",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "学历",
+      "hsk": 5,
+      "sgs": 5,
+      "pinyin": "xué lì",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 5,
+          "pinyin": "xué lì",
+          "word_type": "",
+          "definition": "educational background",
+          "explanation": "a record of formal schooling, academic qualifications, or levels of education attained",
+          "sense-subwords": [
+            {
+              "subword": "学",
+              "sense": "S2"
+            },
+            {
+              "subword": "历",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
     }
   ],
   "phrases": [
