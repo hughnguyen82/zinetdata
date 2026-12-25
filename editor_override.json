@@ -14,7 +14,8 @@
           "definition": "to love; to feel deep affection",
           "explanation": null,
           "word_type": "verb",
-          "display_order": 0
+          "display_order": 0,
+          "refSenseId": "S1"
         },
         {
           "id": "M2",
@@ -24,24 +25,26 @@
           "definition": "to like; to be fond of; to cherish; to treasure",
           "explanation": null,
           "word_type": "verb",
-          "display_order": 1
+          "display_order": 1,
+          "refSenseId": "S2"
         },
         {
           "id": "M3",
           "hsk": 1,
           "sgs": 1,
           "pinyin": "ài",
-          "definition": "love; affection; deep feeling",
+          "definition": "love; deep affection",
           "explanation": null,
           "word_type": "noun",
-          "display_order": 2
+          "display_order": 2,
+          "refSenseId": "S1"
         },
         {
           "id": "S1",
           "hsk": 1,
           "sgs": 1,
           "pinyin": "ài",
-          "definition": "idea of love or strong emotional attachment or care toward a person or thing",
+          "definition": "idea of love or deep affection",
           "explanation": null,
           "display_order": 3
         },
@@ -50,7 +53,7 @@
           "hsk": 1,
           "sgs": 1,
           "pinyin": "ài",
-          "definition": "idea of liking or enjoying or having a strong preference for something",
+          "definition": "idea of liking or enjoying or having a preference for something",
           "explanation": null,
           "display_order": 4
         },
@@ -62,7 +65,8 @@
           "pinyin": "ài",
           "definition": "favorite; someone or something one loves or treasure",
           "explanation": null,
-          "word_type": "noun"
+          "word_type": "noun",
+          "refSenseId": "S2"
         }
       ]
     },
@@ -1106,7 +1110,8 @@
           "definition": "to wrap",
           "explanation": "to cover something by enfolding it",
           "word_type": "verb",
-          "display_order": 0
+          "display_order": 0,
+          "refSenseId": "S1"
         },
         {
           "id": "M2",
@@ -1116,7 +1121,8 @@
           "definition": "bag",
           "explanation": "a container for carrying things",
           "word_type": "noun",
-          "display_order": 1
+          "display_order": 1,
+          "refSenseId": "S1"
         }
       ]
     },
@@ -2262,6 +2268,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "他",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "tā",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "tā",
+          "definition": "idea of a person or thing other than the speaker or listener",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "tā",
+          "definition": "he; him",
+          "explanation": "third-person singular pronoun referring to a male person or to a person of unspecified gender in writing",
+          "word_type": "pronoun",
+          "refSenseId": "S1",
+          "display_order": 0
+        }
+      ]
     }
   ],
   "phrases": [
@@ -2296,6 +2330,89 @@
         {
           "subword": "同学",
           "sense": "M1",
+          "show_in_sense_card": true
+        }
+      ]
+    },
+    {
+      "id": "我知道我的父母爱我",
+      "hsk": 4,
+      "sgs": 2,
+      "edit_text": "我|知道|我|的|父母|爱|我。",
+      "definition": "I know that my parents love me.",
+      "explanation": "",
+      "subwords": [
+        {
+          "subword": "我",
+          "sense": "M1"
+        },
+        {
+          "subword": "知道",
+          "sense": "M1"
+        },
+        {
+          "subword": "我",
+          "sense": "M1"
+        },
+        {
+          "subword": "的",
+          "sense": "M1"
+        },
+        {
+          "subword": "父母",
+          "sense": "M1"
+        },
+        {
+          "subword": "爱",
+          "sense": "M1",
+          "show_in_sense_card": true
+        },
+        {
+          "subword": "我",
+          "sense": "M1"
+        }
+      ]
+    },
+    {
+      "id": "永远不会有太多的爱",
+      "hsk": 4,
+      "sgs": 5,
+      "edit_text": "永远|不|会|有|太|多|的|爱。",
+      "definition": "There can never be too much love.",
+      "explanation": "",
+      "subwords": [
+        {
+          "subword": "永远",
+          "sense": "M1"
+        },
+        {
+          "subword": "不",
+          "sense": "M1"
+        },
+        {
+          "subword": "会",
+          "sense": "M2"
+        },
+        {
+          "subword": "有",
+          "sense": "M1"
+        },
+        {
+          "subword": "太",
+          "sense": "M1"
+        },
+        {
+          "subword": "多",
+          "sense": "M1"
+        },
+        {
+          "subword": "的",
+          "sense": "M2",
+          "show_in_sense_card": false
+        },
+        {
+          "subword": "爱",
+          "sense": "M3",
           "show_in_sense_card": true
         }
       ]
