@@ -128,7 +128,7 @@
             },
             {
               "subword": "爱",
-              "sense": "S1"
+              "sense": "S2"
             }
           ]
         }
@@ -1055,7 +1055,8 @@
           "definition": "half",
           "explanation": null,
           "word_type": "numeral",
-          "display_order": 0
+          "display_order": 0,
+          "refSenseId": "S1"
         }
       ]
     },
