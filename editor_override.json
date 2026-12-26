@@ -1343,7 +1343,7 @@
             },
             {
               "subword": "人",
-              "sense": "S5"
+              "sense": "S1"
             }
           ]
         }
@@ -2611,6 +2611,640 @@
             {
               "subword": "历",
               "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "人",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "rén",
+      "senses": [
+        {
+          "id": "S1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "rén",
+          "definition": "idea of a person, characterized by a role, status, occupation, or relation",
+          "explanation": null,
+          "display_order": 1
+        },
+        {
+          "id": "S2",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "rén",
+          "definition": "idea of people considered together as a group or society",
+          "explanation": null,
+          "display_order": 2
+        },
+        {
+          "id": "S3",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "rén",
+          "definition": "idea of human characteristics, emotion, activity, existence, or effort, as opposed to that of nature or machines or animals",
+          "explanation": null,
+          "display_order": 3
+        },
+        {
+          "id": "M1",
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "rén",
+          "definition": "person; human being",
+          "explanation": null,
+          "word_type": "noun",
+          "refSenseId": "S1",
+          "display_order": 0
+        }
+      ]
+    },
+    {
+      "id": "爱人",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "ài rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "ài rén",
+          "word_type": "",
+          "definition": "spouse; lover",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "爱",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "病人",
+      "hsk": 3,
+      "sgs": 2,
+      "pinyin": "bìng rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "bìng rén",
+          "word_type": "",
+          "definition": "patient",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "病",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "家人",
+      "hsk": 1,
+      "sgs": 1,
+      "pinyin": "jiā rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 1,
+          "sgs": 1,
+          "pinyin": "jiā rén",
+          "word_type": "",
+          "definition": "family members",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "家",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "大人",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "dà rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "dà rén",
+          "word_type": "",
+          "definition": "adult; grown-up",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "大",
+              "sense": "S3"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "客人",
+      "hsk": 3,
+      "sgs": 2,
+      "pinyin": "kè rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "kè rén",
+          "word_type": "",
+          "definition": "guest; visitor",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "客",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "老人",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "lǎo rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "lǎo rén",
+          "word_type": "",
+          "definition": "elderly person",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "老",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "男人",
+      "hsk": 3,
+      "sgs": 2,
+      "pinyin": "nán rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "nán rén",
+          "word_type": "",
+          "definition": "man",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "男",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "女人",
+      "hsk": 3,
+      "sgs": 1,
+      "pinyin": "nǚ rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 1,
+          "pinyin": "nǚ rén",
+          "word_type": "",
+          "definition": "woman",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "女",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "工人",
+      "hsk": 4,
+      "sgs": 1,
+      "pinyin": "gōng rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 1,
+          "pinyin": "gōng rén",
+          "word_type": "",
+          "definition": "worker",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "工",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "敌人",
+      "hsk": 5,
+      "sgs": 5,
+      "pinyin": "dí rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 5,
+          "pinyin": "dí rén",
+          "word_type": "",
+          "definition": "enemy",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "敌",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "亲人",
+      "hsk": 5,
+      "sgs": 2,
+      "pinyin": "qīn rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 2,
+          "pinyin": "qīn rén",
+          "word_type": "",
+          "definition": "family member; loved ones",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "亲",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "人才",
+      "hsk": 5,
+      "sgs": 2,
+      "pinyin": "rén cái",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 2,
+          "pinyin": "rén cái",
+          "word_type": "",
+          "definition": "talented person",
+          "explanation": null,
+          "sense-subwords": [
+            {
+              "subword": "人",
+              "sense": "S1"
+            },
+            {
+              "subword": "才",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "他人",
+      "hsk": 5,
+      "sgs": 1,
+      "pinyin": "tā rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 1,
+          "pinyin": "tā rén",
+          "word_type": "",
+          "definition": "others; other people",
+          "explanation": "他 contributes the sense of other persons; 人 contributes the sense of another person.",
+          "sense-subwords": [
+            {
+              "subword": "他",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "私人",
+      "hsk": 5,
+      "sgs": 5,
+      "pinyin": "sī rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 5,
+          "pinyin": "sī rén",
+          "word_type": "",
+          "definition": "private individual; personal",
+          "explanation": "belonging to an individual, not public; 人 contributes the sense of an individual person, with 私 marking privacy.",
+          "sense-subwords": [
+            {
+              "subword": "私",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "别人",
+      "hsk": 3,
+      "sgs": 2,
+      "pinyin": "bié rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 3,
+          "sgs": 2,
+          "pinyin": "bié rén",
+          "word_type": "",
+          "definition": "other people",
+          "explanation": "别 gives the sense of others distinct from oneself.; 人 contributes the sense of a person distinct from oneself.",
+          "sense-subwords": [
+            {
+              "subword": "别",
+              "sense": "S2"
+            },
+            {
+              "subword": "人",
+              "sense": "S2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "个人",
+      "hsk": 5,
+      "sgs": 1,
+      "pinyin": "gè rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 1,
+          "pinyin": "gè rén",
+          "word_type": "",
+          "definition": "individual, personal",
+          "explanation": "a single person; 人 contributes the sense of a single person, with 个 marking singularity.",
+          "sense-subwords": [
+            {
+              "subword": "个",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "动人",
+      "hsk": 5,
+      "sgs": 1,
+      "pinyin": "dòng rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 1,
+          "pinyin": "dòng rén",
+          "word_type": "",
+          "definition": "moving; touching; charming",
+          "explanation": "affecting emotions of people",
+          "sense-subwords": [
+            {
+              "subword": "动",
+              "sense": "S2"
+            },
+            {
+              "subword": "人",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "感人",
+      "hsk": 4,
+      "sgs": 4,
+      "pinyin": "gǎn rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 4,
+          "sgs": 4,
+          "pinyin": "gǎn rén",
+          "word_type": "",
+          "definition": "touching; moving",
+          "explanation": "stirring emotions of people",
+          "sense-subwords": [
+            {
+              "subword": "感",
+              "sense": "S2"
+            },
+            {
+              "subword": "人",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "惊人",
+      "hsk": 6,
+      "sgs": 3,
+      "pinyin": "jīng rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 3,
+          "pinyin": "jīng rén",
+          "word_type": "",
+          "definition": "astonishing; amazing",
+          "explanation": "surprising to people",
+          "sense-subwords": [
+            {
+              "subword": "惊",
+              "sense": "S1"
+            },
+            {
+              "subword": "人",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "迷人",
+      "hsk": 6,
+      "sgs": 2,
+      "pinyin": "mí rén",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 6,
+          "sgs": 2,
+          "pinyin": "mí rén",
+          "word_type": "",
+          "definition": "charming; captivating",
+          "explanation": "charming people",
+          "sense-subwords": [
+            {
+              "subword": "迷",
+              "sense": "S2"
+            },
+            {
+              "subword": "人",
+              "sense": "S3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "人工",
+      "hsk": 5,
+      "sgs": 1,
+      "pinyin": "rén gōng",
+      "senses": [
+        {
+          "id": "M1",
+          "display_order": 0,
+          "hsk": 5,
+          "sgs": 1,
+          "pinyin": "rén gōng",
+          "word_type": "adjective",
+          "definition": "artificial; man-made; non-natural",
+          "explanation": "made by human labour",
+          "sense-subwords": [
+            {
+              "subword": "人",
+              "sense": "S3"
+            },
+            {
+              "subword": "工",
+              "sense": "S2"
             }
           ]
         }
